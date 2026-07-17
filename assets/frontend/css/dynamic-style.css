@@ -1,0 +1,8 @@
+/* write your own custom css, this will load at header */
+
+.navbar .logo img,
+.navbar .logo-wrapper img,
+.responsive-mobile-menu .logo-wrapper img {
+    max-height: 50px;
+    width: auto;
+}
